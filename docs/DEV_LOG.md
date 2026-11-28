@@ -40,3 +40,4 @@ Automated and verified development entries.
 - `2026-11-27 00:01:28 +0530`: docs(guide): update module usage documentation
 - `2026-11-29 03:06:52 +0530`: perf(indexer): optimize sqlite transaction batch size
 - `2026-11-29 03:16:52 +0530`: fix(recon): sanitize input headers before network probe
+- `2026-11-29 03:26:52 +0530`: feat(osint): improve target metadata deduplication
