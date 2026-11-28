@@ -41,3 +41,4 @@ Automated and verified development entries.
 - `2026-11-29 03:06:52 +0530`: perf(indexer): optimize sqlite transaction batch size
 - `2026-11-29 03:16:52 +0530`: fix(recon): sanitize input headers before network probe
 - `2026-11-29 03:26:52 +0530`: feat(osint): improve target metadata deduplication
+- `2026-11-29 03:36:52 +0530`: feat(export): support ndjson streaming for bulk findings
