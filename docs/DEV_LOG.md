@@ -49,3 +49,4 @@ Automated and verified development entries.
 - `2026-11-29 23:36:04 +0530`: refactor(crypto): streamline hash computation dispatch
 - `2026-11-29 23:46:04 +0530`: chore(audit): verify rate limiter token replenishment
 - `2026-11-29 23:56:04 +0530`: feat(osint): improve target metadata deduplication
+- `2026-11-30 00:06:04 +0530`: feat(export): support ndjson streaming for bulk findings
