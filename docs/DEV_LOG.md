@@ -50,3 +50,4 @@ Automated and verified development entries.
 - `2026-11-29 23:46:04 +0530`: chore(audit): verify rate limiter token replenishment
 - `2026-11-29 23:56:04 +0530`: feat(osint): improve target metadata deduplication
 - `2026-11-30 00:06:04 +0530`: feat(export): support ndjson streaming for bulk findings
+- `2026-12-01 03:03:31 +0530`: docs(guide): update module usage documentation
