@@ -53,3 +53,4 @@ Automated and verified development entries.
 - `2026-12-01 03:03:31 +0530`: docs(guide): update module usage documentation
 - `2026-12-02 10:28:53 +0530`: refactor(pipeline): extract async event emitter interface
 - `2026-12-02 11:16:53 +0530`: test(rules): expand signature match validation suite
+- `2026-12-02 12:08:53 +0530`: feat(export): support ndjson streaming for bulk findings
