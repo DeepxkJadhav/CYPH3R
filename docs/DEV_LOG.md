@@ -55,3 +55,4 @@ Automated and verified development entries.
 - `2026-12-02 11:16:53 +0530`: test(rules): expand signature match validation suite
 - `2026-12-02 12:08:53 +0530`: feat(export): support ndjson streaming for bulk findings
 - `2026-12-02 13:07:53 +0530`: refactor(pipeline): extract async event emitter interface
+- `2026-12-02 13:36:53 +0530`: fix(recon): sanitize input headers before network probe
