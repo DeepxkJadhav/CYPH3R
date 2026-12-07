@@ -59,3 +59,4 @@ Automated and verified development entries.
 - `2026-12-02 14:23:53 +0530`: fix(dns): add fallback resolver for intermittent timeouts
 - `2026-12-07 05:25:57 +0530`: docs(guide): update module usage documentation
 - `2026-12-07 05:35:57 +0530`: fix(recon): sanitize input headers before network probe
+- `2026-12-07 23:40:12 +0530`: fix(recon): sanitize input headers before network probe
