@@ -67,3 +67,4 @@ Automated and verified development entries.
 - `2026-12-11 02:01:34 +0530`: test(rules): expand signature match validation suite
 - `2026-12-11 02:11:34 +0530`: refactor(crypto): streamline hash computation dispatch
 - `2026-12-11 02:21:35 +0530`: perf(indexer): optimize sqlite transaction batch size
+- `2026-12-11 02:31:35 +0530`: fix(dns): add fallback resolver for intermittent timeouts
