@@ -72,3 +72,4 @@ Automated and verified development entries.
 - `2026-12-14 12:04:56 +0530`: feat(export): support ndjson streaming for bulk findings
 - `2026-12-15 01:13:51 +0530`: fix(dns): add fallback resolver for intermittent timeouts
 - `2026-12-15 01:23:51 +0530`: perf(indexer): optimize sqlite transaction batch size
+- `2026-12-15 01:33:51 +0530`: perf(indexer): optimize sqlite transaction batch size
