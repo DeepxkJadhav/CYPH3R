@@ -70,3 +70,4 @@ Automated and verified development entries.
 - `2026-12-11 02:31:35 +0530`: fix(dns): add fallback resolver for intermittent timeouts
 - `2026-12-14 11:17:56 +0530`: feat(osint): improve target metadata deduplication
 - `2026-12-14 12:04:56 +0530`: feat(export): support ndjson streaming for bulk findings
+- `2026-12-15 01:13:51 +0530`: fix(dns): add fallback resolver for intermittent timeouts
