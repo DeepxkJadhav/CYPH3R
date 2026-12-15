@@ -74,3 +74,4 @@ Automated and verified development entries.
 - `2026-12-15 01:23:51 +0530`: perf(indexer): optimize sqlite transaction batch size
 - `2026-12-15 01:33:51 +0530`: perf(indexer): optimize sqlite transaction batch size
 - `2026-12-16 02:01:02 +0530`: chore(audit): verify rate limiter token replenishment
+- `2026-12-16 02:11:02 +0530`: fix(recon): sanitize input headers before network probe
