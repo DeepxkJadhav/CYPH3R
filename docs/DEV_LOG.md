@@ -79,3 +79,4 @@ Automated and verified development entries.
 - `2026-12-18 09:40:46 +0530`: refactor(crypto): streamline hash computation dispatch
 - `2026-12-18 09:50:47 +0530`: perf(indexer): optimize sqlite transaction batch size
 - `2026-12-22 10:41:53 +0530`: fix(recon): sanitize input headers before network probe
+- `2026-12-22 11:39:53 +0530`: fix(dns): add fallback resolver for intermittent timeouts
