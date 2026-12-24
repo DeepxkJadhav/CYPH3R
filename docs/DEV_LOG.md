@@ -83,3 +83,4 @@ Automated and verified development entries.
 - `2026-12-22 11:51:53 +0530`: feat(export): support ndjson streaming for bulk findings
 - `2026-12-23 09:45:45 +0530`: docs(guide): update module usage documentation
 - `2026-12-23 09:55:46 +0530`: feat(export): support ndjson streaming for bulk findings
+- `2026-12-24 10:34:17 +0530`: refactor(crypto): streamline hash computation dispatch
